@@ -1,0 +1,17 @@
+# Java / Quarkus
+target/
+*.log
+
+# Node / React
+node_modules/
+
+# Python
+__pycache__/
+venv/
+
+# IDEs
+.idea/
+.vscode/
+
+# Docker
+.env

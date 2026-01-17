@@ -1,0 +1,202 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #e0f7fa, #ffffff);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #00796b;
+}
+
+h2 {
+  color: #004d40;
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  padding: 0;
+}
+
+.product-card {
+  list-style: none;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.product-card button {
+  background: #00796b;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.product-card button:hover {
+  background: #004d40;
+}
+
+.order-box {
+  margin-top: 30px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.order-box input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.buy-btn {
+  width: 100%;
+  background: #ff7043;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.buy-btn:hover {
+  background: #e64a19;
+}
+
+.message {
+  margin-top: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* =====================
+   Órdenes
+   ===================== */
+
+.order-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.order-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  background: #ffffff;
+  transition: box-shadow 0.2s ease;
+}
+
+.order-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Fila horizontal principal */
+.order-summary {
+  display: grid;
+  grid-template-columns: 1.5fr 1.5fr 1fr 1fr auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.order-summary p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Botón ver más */
+.order-summary button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.order-summary button:hover {
+  background: #0056b3;
+}
+
+/* Detalle desplegable */
+.order-details {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 12px;
+  animation: fadeIn 0.25s ease-in-out;
+}
+
+.order-details ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.order-details li {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.order-card-horizontal {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.order-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.order-main p {
+  margin: 4px 0;
+}
+
+.order-details {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+}
+
+.order-details ul {
+  padding-left: 20px;
+}
+
